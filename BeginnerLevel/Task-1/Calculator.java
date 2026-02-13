@@ -9,7 +9,7 @@ public class Calculator {
 
     public static void main(String[] args) {
 
-        System.out.println("===== SHADOWFOX ENHANCED CALCULATOR =====");
+        System.out.println("===== ENHANCED CALCULATOR =====");
 
         boolean running = true;
 
